@@ -1,5 +1,15 @@
 # likec4-vscode
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3750](https://github.com/likec4/likec4/pull/3750) [`fcdcc80`](https://github.com/likec4/likec4/commit/fcdcc801883221db8ad209fbc380fde53483cbcd) Thanks [@barust-a](https://github.com/barust-a)! - `likec4 export png` and `export jpg` use the `variant` of each dynamic view when neither `--seq` nor `--no-seq` is given. A view with `variant sequence` was exported as a diagram. "Copy as PNG" and "Save as PNG" in VS Code do the same.
+
+- [#3697](https://github.com/likec4/likec4/pull/3697) [`a718bc5`](https://github.com/likec4/likec4/commit/a718bc5d8360ee55822c7e03b6116d8546921030) Thanks [@flaviomartil](https://github.com/flaviomartil)! - Tags no longer have to be declared in the specification upfront. Using a tag that is not declared yet, for example `#deprecated` on an element, declares it inline and adds it to the specification. Declare tags in the specification when you need to assign them a color; a specification declaration takes precedence over inline uses.
+
+- [#3563](https://github.com/likec4/likec4/pull/3563) [`b664a1e`](https://github.com/likec4/likec4/commit/b664a1e30110c490999414ca9fd25058ef5b0bd1) Thanks [@amandomv](https://github.com/amandomv)! - Style relationships by tag or kind in element views, see [#1234](https://github.com/likec4/likec4/issues/1234): `style relationship.tag = #critical { color red }` or `style relationship.kind = async { line dotted }`, inside a view or in the `views` block to cover every element view in it. Several targets can share one rule, separated by commas, and `!=` matches the relationships without the tag or kind.
+
 ## 1.62.0
 
 ### Patch Changes

@@ -1,5 +1,29 @@
 # @likec4/language-server
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3724](https://github.com/likec4/likec4/pull/3724) [`3a07034`](https://github.com/likec4/likec4/commit/3a07034c3d6c0d536865b8d28b4d6f67548b9838) Thanks [@barust-a](https://github.com/barust-a)! - In a diff's compare views, elements with a scoped view now show the button to navigate to it, as in the views of the model. Fixes [#3721](https://github.com/likec4/likec4/issues/3721).
+
+- [#3766](https://github.com/likec4/likec4/pull/3766) [`140b8b6`](https://github.com/likec4/likec4/commit/140b8b689466016f7159e6219c511fdcf734db5b) Thanks [@erendirek](https://github.com/erendirek)! - The "Convert to Markdown" quick fix keeps the text of strings with escapes: `'C:\\temp'` lost its backslash, and a string with three escaped quotes in a row became an invalid one
+
+- [#3770](https://github.com/likec4/likec4/pull/3770) [`39d6023`](https://github.com/likec4/likec4/commit/39d6023676c45ad1ca45be2eaf0b3b3d292da8c7) Thanks [@MikeFTV](https://github.com/MikeFTV)! - Elements can be named `order` or `sizing` again (regression in 1.59.3)
+
+- [#3719](https://github.com/likec4/likec4/pull/3719) [`084c08e`](https://github.com/likec4/likec4/commit/084c08e19ab6256fad46a4d13890b86b56ddddf9) Thanks [@SwastikTripathi](https://github.com/SwastikTripathi)! - Formatting a tab-indented file with spaces now indents comments like the code around them, instead of keeping their tabs or moving them to the start of the line
+
+- [#3697](https://github.com/likec4/likec4/pull/3697) [`a718bc5`](https://github.com/likec4/likec4/commit/a718bc5d8360ee55822c7e03b6116d8546921030) Thanks [@flaviomartil](https://github.com/flaviomartil)! - Tags no longer have to be declared in the specification upfront. Using a tag that is not declared yet, for example `#deprecated` on an element, declares it inline and adds it to the specification. Declare tags in the specification when you need to assign them a color; a specification declaration takes precedence over inline uses.
+
+- [#3715](https://github.com/likec4/likec4/pull/3715) [`58e889b`](https://github.com/likec4/likec4/commit/58e889b870000de94665f60cc35c3412a456b557) Thanks [@amandomv](https://github.com/amandomv)! - Keep the files of a nested project out of its parent project, so the same element, kind or view names in both are no longer reported as duplicates
+
+- [#3563](https://github.com/likec4/likec4/pull/3563) [`b664a1e`](https://github.com/likec4/likec4/commit/b664a1e30110c490999414ca9fd25058ef5b0bd1) Thanks [@amandomv](https://github.com/amandomv)! - Style relationships by tag or kind in element views, see [#1234](https://github.com/likec4/likec4/issues/1234): `style relationship.tag = #critical { color red }` or `style relationship.kind = async { line dotted }`, inside a view or in the `views` block to cover every element view in it. Several targets can share one rule, separated by commas, and `!=` matches the relationships without the tag or kind.
+- Updated dependencies [[`d055d90`](https://github.com/likec4/likec4/commit/d055d9090e648a8c6b2df184623cb21703e40bcb), [`a42ac21`](https://github.com/likec4/likec4/commit/a42ac21e05c997da3d3661936f3a42d77b01d2cc), [`9329f7d`](https://github.com/likec4/likec4/commit/9329f7d2657442ad0e36fdc4433b55673c5fd582), [`47a3f8d`](https://github.com/likec4/likec4/commit/47a3f8dbc138c86bf3cdc50063ed581035e8a189), [`553240a`](https://github.com/likec4/likec4/commit/553240aa817287e0511012bfadaf54efd42d31eb), [`f127b6f`](https://github.com/likec4/likec4/commit/f127b6f3b47c3939ee9ad0f3e7995af742f36a29), [`e53ff56`](https://github.com/likec4/likec4/commit/e53ff563e5611406a783d9801cda0d0dd0402142), [`e5b578a`](https://github.com/likec4/likec4/commit/e5b578a95b5623aaaf50de292a5544f458cd204b), [`aa21bb2`](https://github.com/likec4/likec4/commit/aa21bb287456758d0de509c138ff7033768e8943), [`b664a1e`](https://github.com/likec4/likec4/commit/b664a1e30110c490999414ca9fd25058ef5b0bd1)]:
+  - @likec4/core@1.62.1
+  - @likec4/generators@1.62.1
+  - @likec4/layouts@1.62.1
+  - @likec4/config@1.62.1
+  - @likec4/log@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes

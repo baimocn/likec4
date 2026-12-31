@@ -1,5 +1,12 @@
 # @likec4/leanix-bridge
 
+## 1.62.1
+
+### Patch Changes
+
+- Updated dependencies [[`d055d90`](https://github.com/likec4/likec4/commit/d055d9090e648a8c6b2df184623cb21703e40bcb), [`a42ac21`](https://github.com/likec4/likec4/commit/a42ac21e05c997da3d3661936f3a42d77b01d2cc), [`e5b578a`](https://github.com/likec4/likec4/commit/e5b578a95b5623aaaf50de292a5544f458cd204b), [`b664a1e`](https://github.com/likec4/likec4/commit/b664a1e30110c490999414ca9fd25058ef5b0bd1)]:
+  - @likec4/core@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes

@@ -1,5 +1,17 @@
 # @likec4/core
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3769](https://github.com/likec4/likec4/pull/3769) [`d055d90`](https://github.com/likec4/likec4/commit/d055d9090e648a8c6b2df184623cb21703e40bcb) Thanks [@DenisMayorko](https://github.com/DenisMayorko)! - Preserve cached edge direction when restoring a layouted view from cache, so bidirectional deployment edges with `dir: 'both'` do not produce false `direction-changed` drifts after a cache hit.
+
+- [#3760](https://github.com/likec4/likec4/pull/3760) [`a42ac21`](https://github.com/likec4/likec4/commit/a42ac21e05c997da3d3661936f3a42d77b01d2cc) Thanks [@barust-a](https://github.com/barust-a)! - In deployment views, a relation included by its exact ends (`include n2.service -> n1.db`) is now shown even if the same relation is also shown inside another node. Fixes [#1475](https://github.com/likec4/likec4/issues/1475).
+
+- [#3748](https://github.com/likec4/likec4/pull/3748) [`e5b578a`](https://github.com/likec4/likec4/commit/e5b578a95b5623aaaf50de292a5544f458cd204b) Thanks [@DenisMayorko](https://github.com/DenisMayorko)! - Keep relations from both directions when deployment view edges are merged into a bidirectional edge.
+
+- [#3563](https://github.com/likec4/likec4/pull/3563) [`b664a1e`](https://github.com/likec4/likec4/commit/b664a1e30110c490999414ca9fd25058ef5b0bd1) Thanks [@amandomv](https://github.com/amandomv)! - Style relationships by tag or kind in element views, see [#1234](https://github.com/likec4/likec4/issues/1234): `style relationship.tag = #critical { color red }` or `style relationship.kind = async { line dotted }`, inside a view or in the `views` block to cover every element view in it. Several targets can share one rule, separated by commas, and `!=` matches the relationships without the tag or kind.
+
 ## 1.62.0
 
 ### Patch Changes

@@ -1,5 +1,55 @@
 # likec4
 
+## 1.62.1
+
+### Patch Changes
+
+- [#3713](https://github.com/likec4/likec4/pull/3713) [`d0e893f`](https://github.com/likec4/likec4/commit/d0e893f2d7663750d99dc399c393f2bca64d4675) Thanks [@barust-a](https://github.com/barust-a)! - The `code-to-likec4` skill also scans C#: types, usings and ASP.NET Core routes. Resolves [#3690](https://github.com/likec4/likec4/issues/3690).
+
+- [#3725](https://github.com/likec4/likec4/pull/3725) [`d2c9a68`](https://github.com/likec4/likec4/commit/d2c9a689a5f5ff9d3ce7684ca91990f36624b9bc) Thanks [@barust-a](https://github.com/barust-a)! - The `code-to-likec4` skill gives a file whose name starts with a digit, such as a Next.js `pages/404.tsx`, the identifier `n404`. The `_404` it used before broke every relationship to that file (`app.pages._404` reads as the `._` operator), so the generated model failed validation.
+
+- [#3755](https://github.com/likec4/likec4/pull/3755) [`eefb02f`](https://github.com/likec4/likec4/commit/eefb02f0b786d3446ece4c25d6838e797c76bdbd) Thanks [@barust-a](https://github.com/barust-a)! - Views embedded with an `<iframe>` have a full screen button, which opens the diagram with pan and zoom. On another domain the iframe needs `allow="fullscreen"`, as in the snippet of the Share dialog. Closes [#3101](https://github.com/likec4/likec4/issues/3101).
+
+- [#3750](https://github.com/likec4/likec4/pull/3750) [`fcdcc80`](https://github.com/likec4/likec4/commit/fcdcc801883221db8ad209fbc380fde53483cbcd) Thanks [@barust-a](https://github.com/barust-a)! - `likec4 export png` and `export jpg` use the `variant` of each dynamic view when neither `--seq` nor `--no-seq` is given. A view with `variant sequence` was exported as a diagram. "Copy as PNG" and "Save as PNG" in VS Code do the same.
+
+- [#3749](https://github.com/likec4/likec4/pull/3749) [`9329f7d`](https://github.com/likec4/likec4/commit/9329f7d2657442ad0e36fdc4433b55673c5fd582) Thanks [@barust-a](https://github.com/barust-a)! - Export dynamic views with `variant sequence` to Mermaid and PlantUML as sequence diagrams, closes [#2308](https://github.com/likec4/likec4/issues/2308) and [#3359](https://github.com/likec4/likec4/issues/3359).
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Faster pan and zoom of diagrams with long dashed relationships.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Faster pan and zoom of diagrams with many relationships.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Faster pan of large diagrams when they are zoomed out.
+
+- [#3728](https://github.com/likec4/likec4/pull/3728) [`2eb20ff`](https://github.com/likec4/likec4/commit/2eb20ff24b2dc1099fdb5a7e17eda9ee7d169cfe) Thanks [@akysil](https://github.com/akysil)! - Fix a blank page when opening HTML exported with `likec4 build --output-single-file`.
+
+- [#3722](https://github.com/likec4/likec4/pull/3722) [`e53ff56`](https://github.com/likec4/likec4/commit/e53ff563e5611406a783d9801cda0d0dd0402142) Thanks [@padamson](https://github.com/padamson)! - Graphviz-rendered text cut short by a line limit (node titles, technology, descriptions, and edge labels) now ends with an ellipsis (`…`) trimmed to fit the box width.
+
+- [#3697](https://github.com/likec4/likec4/pull/3697) [`a718bc5`](https://github.com/likec4/likec4/commit/a718bc5d8360ee55822c7e03b6116d8546921030) Thanks [@flaviomartil](https://github.com/flaviomartil)! - Tags no longer have to be declared in the specification upfront. Using a tag that is not declared yet, for example `#deprecated` on an element, declares it inline and adds it to the specification. Declare tags in the specification when you need to assign them a color; a specification declaration takes precedence over inline uses.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Labels, dashes, shadows and buttons of large diagrams stay visible while panning.
+
+- [#3757](https://github.com/likec4/likec4/pull/3757) [`22aa008`](https://github.com/likec4/likec4/commit/22aa008f7de9e89cb934f496dd6e80617576b609) Thanks [@barust-a](https://github.com/barust-a)! - Web addresses in metadata are clickable links in the element details card. Closes [#1640](https://github.com/likec4/likec4/issues/1640).
+
+- [#3712](https://github.com/likec4/likec4/pull/3712) [`bf3f190`](https://github.com/likec4/likec4/commit/bf3f19035f43e3408d4982a4a93ad3d07feea133) Thanks [@edeak-jsq](https://github.com/edeak-jsq)! - Fix the React Flow provider error when opening the workspace map in the packaged viewer.
+
+- [#3776](https://github.com/likec4/likec4/pull/3776) [`8c681e0`](https://github.com/likec4/likec4/commit/8c681e0b2cc60933a50c07411ffcc62c96fb782c) Thanks [@leninworld](https://github.com/leninworld)! - Fix edges disappearing on hover in large relationships browsers.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Relationships browser no longer freezes on elements with hundreds or thousands of relationships.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - Relationships browser opens, pans and zooms smoothly with thousands of relationships.
+
+- [#3693](https://github.com/likec4/likec4/pull/3693) [`83ca74d`](https://github.com/likec4/likec4/commit/83ca74d9fc52319934fb606f6275f6471bb28afd) Thanks [@davydkov](https://github.com/davydkov)! - The project selector, the Export menu and the theme toggle in the app header follow the LikeC4 design system: menu rows use the same 13px control text as the rest of the app, the current project is marked as the selected row, search matches use the highlight color of the theme, and the header buttons share one button style in light and dark themes.
+
+- [#3771](https://github.com/likec4/likec4/pull/3771) [`4406fff`](https://github.com/likec4/likec4/commit/4406fffee0cb08246f27a5db4aa2cd33d69be958) Thanks [@Eliav2](https://github.com/Eliav2)! - New `enableStickyCompoundHeaders` prop of the diagram, off by default: title and buttons of a compound move along its top to stay in the view, when the compound is wider than the screen.
+
+- [#3777](https://github.com/likec4/likec4/pull/3777) [`04fa809`](https://github.com/likec4/likec4/commit/04fa8098291ed2d1706da3855f02bfde5eeb223c) Thanks [@davydkov](https://github.com/davydkov)! - New experimental `--next` flag (`--try-next`) for `likec4 start` and `likec4 build` opens the next version of the UI, the docking shell: views open in tabs, with search, an inspector and docks. Several projects open on a workspace overview; a single project opens on its index view. "Share" copies a link that opens the tab as you see it: the view, the walkthrough step or the focus, the selection and the open panels. The same is set with `tryNext: true` in `likec4.app.config.ts` or in the options of the Vite plugin. Without the flag, the "Try new UI" button of `likec4 start` opens it from the current UI.
+
+- [#3790](https://github.com/likec4/likec4/pull/3790) [`7d8132a`](https://github.com/likec4/likec4/commit/7d8132af0bbafa96a93e35e11491a802f363082b) Thanks [@davydkov](https://github.com/davydkov)! - Type-fest is updated to version 6.
+
+- [#3788](https://github.com/likec4/likec4/pull/3788) [`fa36f4b`](https://github.com/likec4/likec4/commit/fa36f4b8984235ec0ac562443054aeec48976e71) Thanks [@davydkov](https://github.com/davydkov)! - The language server uses Langium 4.5. The playground editor uses Monaco 41 and Monaco Editor React 8.1.
+- Updated dependencies []:
+  - @likec4/log@1.62.1
+
 ## 1.62.0
 
 ### Patch Changes
